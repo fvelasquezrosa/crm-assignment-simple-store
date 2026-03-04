@@ -3,9 +3,11 @@
 <ul>
   <% @products.each do |product| %>
     <li>
-      <%= link_to product.title, product_path(product) %>
-      - $<%= product.price %>
-      (Stock: <%= product.stock_quantity %>)
+      <%= link_to product.title, product_path(product) %><br>
+
+      Price: $<%= product.price %><br>
+      Stock: <%= product.stock_quantity %><br>
+      Category: <%= product.category.name %>
     </li>
   <% end %>
 </ul>
