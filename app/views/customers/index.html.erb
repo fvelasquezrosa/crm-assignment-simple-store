@@ -1,0 +1,12 @@
+<h1>All Customers</h1>
+
+<nav>
+  <%= link_to "Alphabetized Customers", customers_alphabetized_path %> |
+  <%= link_to "Customers Missing Email", customers_missing_email_path %>
+</nav>
+
+<hr>
+
+<% @customers.each do |customer| %>
+  <%= render partial: "customer", locals: { customer: customer } %>
+<% end %>

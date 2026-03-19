@@ -35,4 +35,4 @@ rows.each_with_index do |row, i|
   )
 end
 
-puts "Seeded #{Category.count} categories and #{Product.count} products."
+puts "Seeded #{Category.count} categories and #{Product.count} products."AdminUser.create!(email: 'admin@example.com', password: 'password', password_confirmation: 'password') if Rails.env.development?

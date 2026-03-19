@@ -1,0 +1,16 @@
+<div class="customer-card">
+  <div class="customer-image">
+    <% if customer.image.attached? %>
+      <%= image_tag customer.image, size: "150x150" %>
+    <% else %>
+      <p>No image available</p>
+    <% end %>
+  </div>
+
+  <div class="customer-details">
+    <h2><%= customer.full_name %></h2>
+    <p><strong>Phone:</strong> <%= customer.phone_number.presence || "N/A" %></p>
+    <p><strong>Email:</strong> <%= customer.email_address.presence || "Missing email" %></p>
+    <p><strong>Notes:</strong> <%= customer.notes.presence || "No notes" %></p>
+  </div>
+</div>
